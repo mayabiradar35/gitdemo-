@@ -1,3 +1,3 @@
 # gitdemo-
 myfirstdemo
-ready to be get committed
+ready to get committed
